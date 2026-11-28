@@ -1,7 +1,7 @@
 {
  "v": 2,
  "stamps": {
-  "results/r1-D6": 1795909596757,
+  "results/r1-D6": 1795909607259,
   "results/r1-D7": 1795707403989,
   "settings/rounds/1": 1795707358592,
   "settings/timer": 1795707361625,
@@ -11,8 +11,8 @@
   "r1-D6": {
    "a": 5,
    "b": 2,
-   "confirmed": true,
-   "short": true
+   "confirmed": false,
+   "short": false
   }
  },
  "finals": {},
@@ -38,5 +38,5 @@
    ]
   }
  },
- "savedAt": "2026-11-28T23:46:38.214Z"
+ "savedAt": "2026-11-28T23:46:48.164Z"
 }

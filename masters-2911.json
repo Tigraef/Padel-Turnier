@@ -30,7 +30,7 @@
   "results/r7-D9": 1795956085259,
   "results/r7-D6": 1795956104426,
   "finals/p3": 1795957165418,
-  "finals/p5": 1795957569122,
+  "finals/p5": 1795957571287,
   "finals/final": 1795957252046,
   "finals/p7": 1795957530389,
   "settings/rounds/1": 1795707358592,
@@ -222,10 +222,10 @@
    "teamA": "t5",
    "teamB": "t1",
    "a": 3,
-   "b": 3,
+   "b": 5,
    "winner": null,
    "started": true,
-   "confirmed": false
+   "confirmed": true
   },
   "final": {
    "teamA": "t4",
@@ -271,5 +271,5 @@
    "mode": "play"
   }
  },
- "savedAt": "2026-11-29T13:06:09.559Z"
+ "savedAt": "2026-11-29T13:06:11.323Z"
 }

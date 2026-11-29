@@ -6,7 +6,7 @@
   "results/r1-D8": 1795948016490,
   "results/r1-D6": 1795948063499,
   "results/r2-D9": 1795948885148,
-  "results/r2-D7": 1795949173676,
+  "results/r2-D7": 1795949174743,
   "settings/rounds/1": 1795707358592,
   "settings/timer": 1795707361625,
   "settings/teams/t8": 1795877334796
@@ -45,8 +45,7 @@
   "r2-D7": {
    "a": 2,
    "b": 6,
-   "suggested": "b",
-   "confirmed": false,
+   "confirmed": true,
    "short": false
   }
  },
@@ -73,5 +72,5 @@
    ]
   }
  },
- "savedAt": "2026-11-29T10:46:13.966Z"
+ "savedAt": "2026-11-29T10:46:15.587Z"
 }

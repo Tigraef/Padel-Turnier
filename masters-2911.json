@@ -29,7 +29,7 @@
   "results/r7-D8": 1795956008243,
   "results/r7-D9": 1795956085259,
   "results/r7-D6": 1795956104426,
-  "finals/p3": 1795957162951,
+  "finals/p3": 1795957165418,
   "settings/rounds/1": 1795707358592,
   "settings/timer": 1795707361625,
   "settings/teams/t8": 1795877334796
@@ -209,10 +209,10 @@
    "teamA": "t3",
    "teamB": "t8",
    "a": 5,
-   "b": null,
+   "b": 3,
    "winner": null,
    "started": true,
-   "confirmed": false
+   "confirmed": true
   }
  },
  "manualTies": {},
@@ -237,5 +237,5 @@
    ]
   }
  },
- "savedAt": "2026-11-29T12:59:23.807Z"
+ "savedAt": "2026-11-29T12:59:25.461Z"
 }

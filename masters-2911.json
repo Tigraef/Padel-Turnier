@@ -3,6 +3,7 @@
  "stamps": {
   "results/r1-D7": 1795947598113,
   "results/r1-D9": 1795947901572,
+  "results/r1-D8": 1795948015661,
   "results/r1-D6": 1795909609374,
   "settings/rounds/1": 1795707358592,
   "settings/timer": 1795707361625,
@@ -19,6 +20,13 @@
    "a": 5,
    "b": 3,
    "confirmed": true,
+   "short": false
+  },
+  "r1-D8": {
+   "a": 2,
+   "b": 6,
+   "suggested": "a",
+   "confirmed": false,
    "short": false
   }
  },
@@ -45,5 +53,5 @@
    ]
   }
  },
- "savedAt": "2026-11-29T10:25:02.497Z"
+ "savedAt": "2026-11-29T10:26:56.474Z"
 }
